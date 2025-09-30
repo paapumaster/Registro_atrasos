@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Control de Atrasos - Colegio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .header {
+            text-align: center;
+            color: white;
+            margin-bottom: 40px;
+        }
+
+        .header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+
+        .dashboard {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin-bottom: 40px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            text-decoration: none;
+            color: #333;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+        }
+
+        .card i {
+            font-size: 3rem;
+            margin-bottom: 15px;
+            color: #667eea;
+        }
+
+        .card h2 {
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+            color: #333;
+        }
+
+        .card p {
+            color: #666;
+            line-height: 1.6;
+        }
+
+        .btn {
+            display: inline-block;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            padding: 12px 30px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: bold;
+            margin: 10px 5px;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        .stats {
+            background: rgba(255,255,255,0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            padding: 30px;
+            margin-top: 30px;
+            color: white;
+        }
+
+        .stats h2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        @media (max-width: 768px) {
+            .dashboard {
+                grid-template-columns: 1fr;
+            }
+            
+            .header h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🏫 Sistema de Control de Atrasos</h1>
+            <p>Gestión eficiente de llegadas tardías - Colegio</p>
+        </div>
+
+        <div class="dashboard">
+
+            <a href="/agregar-estudiante" class="card">
+                <div>👨‍🎓</div>
+                <h2>Agregar Estudiante</h2>
+                <p>Registrar nuevo estudiante en el sistema</p>
+            </a>
+
+
+            <a href="/registrar-atraso" class="card">
+                <div>⏰</div>
+                <h2>Registrar Atraso</h2>
+                <p>Registrar nueva llegada tardía de estudiante</p>
+            </a>
+
+            <a href="/atrasos" class="card">
+                <div>📋</div>
+                <h2>Ver Atrasos</h2>
+                <p>Consultar historial de atrasos registrados</p>
+            </a>
+
+            <a href="/estudiantes" class="card">
+                <div>👨‍🎓</div>
+                <h2>Gestión de Estudiantes</h2>
+                <p>Administrar lista de estudiantes</p>
+            </a>
+        </div>
+
+
+
+        <div class="stats">
+            <h2>📊 Acciones Rápidas</h2>
+            <div style="text-align: center;">
+                <a href="/registrar-atraso" class="btn">➕ Nuevo Atraso</a>
+                <a href="/atrasos" class="btn">📊 Ver Reportes</a>
+                <a href="/estudiantes" class="btn">👥 Lista Estudiantes</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
